@@ -1,5 +1,16 @@
 # What changed
 
+## 3.0
+- Move a whole folder to Private, and it stays a folder inside
+- Fit a whole photo into the right size for WhatsApp, Instagram, Facebook, LinkedIn, X and more, with any colour around it
+- Home screen widgets: Photo in three sizes, Latest photos and Shortcuts
+- Sort Library, Videos, albums and the photos inside them
+- Pinch Albums to fit one to four across
+- Show or hide videos in Library, and choose the tabs in the bottom bar
+- Triple tap to zoom in further
+- Tiny photos scroll more smoothly, one swipe goes further, and you can choose how far
+- Settings are grouped: Videos, and Look and feel
+
 ## 2.9.1
 - Settings, menus and pop-ups now wear the glass you choose in Button glass
 - The message in an empty Private folder no longer runs off the screen

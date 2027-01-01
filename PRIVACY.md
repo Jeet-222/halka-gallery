@@ -18,6 +18,10 @@ From version 2.8, the app can keep a copy of your Private photos and videos in `
 
 The app never uploads this folder and never sends your password. If you forget the password, the backup cannot be opened by anyone. If you use another app that syncs your Documents folder, that app may copy the encrypted files.
 
+**Home screen widgets**
+
+Widgets show your photos on the home screen, where anyone holding the phone can see them. They never show Private photos, hidden albums, or albums you left out of Library. They are drawn on the phone and send nothing anywhere.
+
 **What Android may back up**
 
 If your phone's own backup is on, Android can save the app's settings and the notes you write on photos to your Google account.

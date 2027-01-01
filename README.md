@@ -36,7 +36,8 @@
 ### Look around
 - **Library** with Photos, Months and Calendar views. In Calendar, each day wears one of its own photos.
 - **Videos** in a tab of their own.
-- **Albums** you can create, and move or copy photos between. Choose which ones show in Library.
+- **Albums** you can create, and move or copy photos between. Choose which ones show in Library, and pinch to fit one to four across.
+- **Sort** Library, Videos and albums by date, name, size or length. Sort albums by latest photo, and the album you just added to comes first.
 - **Memories** gathered from your own days, months and years.
 - **Map** of where your photos were taken.
 - Swipe left or right to change tabs.
@@ -49,7 +50,7 @@
 
 ### View
 - 20 transitions between photos.
-- Zoom, and rotate with two fingers to any angle.
+- Zoom, and rotate with two fingers to any angle. Tap twice to go close, three times to go closest.
 - Swipe up for lens, shutter, ISO, size, folder, colours and the words in the photo.
 - Set a photo as the wallpaper for the home screen, the lock screen or both.
 - Halka can be your default app for opening photos and videos.
@@ -68,17 +69,31 @@
 - Six looks: Original, Vivid, Dusk, Frost, Noir and Fade.
 - Light, contrast, colour and warmth.
 - Crop, rotate and straighten.
+- **Fit for social media:** put the whole photo in a frame of the right size for WhatsApp, Instagram, Facebook, LinkedIn, X, YouTube, Telegram or Pinterest. Nothing is cut. The space around it can be white, a blur of the photo, or any colour you choose.
 - Every edit is saved as a copy, so the original is never touched.
 
 ### Keep private
-- **Private** moves photos out of the shared gallery and into the app, behind your fingerprint or screen lock.
+- **Private** moves photos out of the shared gallery and into the app, behind your fingerprint or screen lock. Move a whole folder at once and it stays a folder inside.
 - **Private backup** (new in 2.8) keeps an encrypted copy of every Private photo and video in `Documents/Halka Private`, so they can survive an uninstall. Only your password opens it.
 - **Hidden albums** keeps a whole album out of Library, Search, Memories and the map.
 - **Bin** lets you bring deleted photos back.
 
+### On your home screen
+- **Photo** widgets in three sizes: memories, favourites, newest photos or one album. They change through the day, or when you tap the button.
+- **Latest photos** and **Shortcuts** widgets. All of them can be resized.
+- Widgets never show anything from Private or hidden albums.
+
+<p align="center"><img src="images/widgets.jpg" width="90%" alt="Photo, Latest photos and Shortcuts widgets on a home screen"></p>
+
+### Make it yours
+- Choose which tabs the bottom bar shows, and whether videos appear in Library and Albums.
+- Choose how far one swipe scrolls.
+
+<p align="center"><img src="images/new-3.jpg" alt="New in 3.0: whole photos for WhatsApp, folders inside Private, albums four across, and sorting"></p>
+
 ## 20 transitions
 
-Pick one in **Albums → Settings → Transition**. Photos and tabs both use it. *Shuffle* deals a different one each time.
+Pick one in **Albums → Settings → Look and feel → Transition**. Photos and tabs both use it. *Shuffle* deals a different one each time.
 
 <p align="center"><img src="images/transitions.jpg" width="80%" alt="All 20 transitions, each caught halfway: Glide, Slide, Fade, Zoom, Stack, Cube, Flip, Carousel, Book, Toss, Drop, Rise, Roll, Fan, Swirl, Curtain, Blinds, Iris, Mosaic and Shuffle"></p>
 
