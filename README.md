@@ -72,6 +72,7 @@
 
 ### Keep private
 - **Private** moves photos out of the shared gallery and into the app, behind your fingerprint or screen lock.
+- **Private backup** (new in 2.8) keeps an encrypted copy of every Private photo and video in `Documents/Halka Private`, so they can survive an uninstall. Only your password opens it.
 - **Hidden albums** keeps a whole album out of Library, Search, Memories and the map.
 - **Bin** lets you bring deleted photos back.
 
@@ -98,12 +99,13 @@ Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it 
 | Why does it ask for internet? | For two things only: map pictures from OpenStreetMap, and a once-a-day check for a new version on GitHub. You can turn the check off. |
 | Who reads the words in my photos? | Only your phone. That text, and the places photos were taken, are left out of Android's cloud backup. |
 | Can other apps see my Private photos? | No. They sit in the app's own storage, which other apps cannot open. Screenshots are blocked while Private is open. |
+| Can someone open my Private backup? | Not without your password. Every file is locked with AES-256 encryption, and even the photo's name is hidden. Halka never uploads the backup. |
 | Can it delete photos on its own? | No. Photos are deleted only when you ask. |
 | Can someone else fake an update? | Android installs an update over Halka only if it carries the same signature as the version you have. |
 
 **Check your download.** Each release lists the SHA-256 of its file. If yours matches, it is exactly the file that was published here.
 
-**Two limits worth knowing.** Private photos are locked but not separately encrypted, and they are not backed up. Hiding an *album* hides it in Halka only, so other gallery apps still show it. Use Private for anything sensitive.
+**Two limits worth knowing.** Inside the app, Private photos are locked but not separately encrypted; the backup files are. The backup is off until you turn it on. Hiding an *album* hides it in Halka only, so other gallery apps still show it. Use Private for anything sensitive.
 
 Full details are in [PRIVACY.md](PRIVACY.md).
 
@@ -116,7 +118,15 @@ Full details are in [PRIVACY.md](PRIVACY.md).
 **To update**, install the new version over the old one. Your settings, notes and Private photos stay.
 
 > [!WARNING]
-> **Before you uninstall**, bring your Private photos back to the gallery. They live only inside the app, and uninstalling can delete them for good.
+> **Keep your Private photos safe.** From version 2.8, turn on **Albums → Settings → Private backup** and choose a password. Before you uninstall, open Private backup and check that it says everything is backed up.
+>
+> Without a backup, Private photos live only inside the app, and uninstalling can delete them for good.
+
+**To bring them back** after reinstalling, open **Albums → Settings → Private backup → Restore from a backup**, choose the folder `Documents/Halka Private`, and type your password.
+
+- **Don't lose the password.** It is never sent anywhere, so nobody can recover it, including the developer.
+- **The backup is on the same phone.** To be safe if the phone is lost or reset, copy the `Halka Private` folder to a computer or another drive.
+- **It takes space.** Each Private photo or video is stored a second time.
 
 ## Works on
 

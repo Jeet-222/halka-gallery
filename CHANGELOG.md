@@ -1,5 +1,10 @@
 # What changed
 
+## 2.8
+- Private backup: an encrypted copy of your Private photos that can survive an uninstall, opened only with your password
+- Restore brings back photos with their names, dates, albums and notes
+- Hiding a photo in Private now offers to back it up
+
 ## 2.7, first public release
 - Tells you when a new version is out, with a switch to turn that off
 - Words read from photos, and photo places, are left out of Android's backup
