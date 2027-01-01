@@ -1,26 +1,28 @@
 <p align="center"><img src="images/banner.png" alt="Halka Gallery: your photos, in glass"></p>
 
 <p align="center">
-  <a href="https://github.com/Jeet-222/halka-gallery/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; <a href="CHANGELOG.md">What changed</a>
-  &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a>
-  &nbsp;·&nbsp; <a href="https://github.com/Jeet-222/halka-gallery/issues">Report a problem</a>
+  <a href="https://github.com/Jeet-222/halka-gallery/releases/latest"><img src="https://img.shields.io/github/v/release/Jeet-222/halka-gallery?label=Download&color=4b3fd8&style=for-the-badge" alt="Download the latest version"></a>
+  <img src="https://img.shields.io/badge/Android-11%2B-1f9d6b?style=for-the-badge" alt="Android 11 and later">
+  <img src="https://img.shields.io/badge/Size-5_MB-6b5f8a?style=for-the-badge" alt="About 5 MB">
+  <img src="https://img.shields.io/badge/Ads-none-6b5f8a?style=for-the-badge" alt="No ads">
 </p>
 
-Halka Gallery is a photo and video gallery for Android 11 and later. It is about 5 MB, free, and has no ads or account. *Halka* (হালকা) is Bengali for *light*.
+<p align="center">
+  <a href="#why-halka">Why Halka</a> · <a href="#everything-it-does">Features</a> · <a href="#20-transitions">Transitions</a> · <a href="#how-safe-is-it">Safety</a> · <a href="#install">Install</a> · <a href="CHANGELOG.md">What changed</a>
+</p>
 
-## What it does
+**Halka Gallery** is a photo and video gallery that looks like glass, moves like water, and keeps your photos to yourself. The whole app is about 5 MB. It is free, with no ads and no account.
 
-| | |
-|---|---|
-| **Look around** | Photos, Months and Calendar views, a Videos tab, albums, memories and a map of where photos were taken |
-| **Find** | Search by colour, date, album, file name, or English words written inside a photo |
-| **View** | 19 page transitions, two-finger rotate, swipe up for lens, size and colours |
-| **Write on the back** | Turn a photo over and leave a handwritten-style note, in English or Bengali |
-| **Watch** | Speed, subtitles, audio tracks, aspect ratio, repeat, sleep timer, pop-up window |
-| **Edit** | Looks, light, contrast, colour, warmth, crop, rotate and straighten |
-| **Keep private** | Move photos into Private, or hide a whole album, behind your fingerprint or screen lock |
-| **Make it yours** | Six bar styles, six kinds of glass, and Living glass that follows how you tilt the phone |
+*Halka* (হালকা) is Bengali for *light*.
+
+## Why Halka
+
+- **Real glass, not a grey blur.** Bars and buttons bend and blur the photo behind them as you scroll. Tilt the phone and the light on the glass moves with your hand.
+- **Built for fast screens.** Every screen was measured frame by frame, and work that did not need repeating was taken out. It is made for 120 Hz phones.
+- **Full size, tiny app.** An editor, a video player with subtitles, a map, a private space and text search, all in about 5 MB.
+- **Photos that remember.** Turn any photo over, like a paper print, and write on the back. Search finds those words years later.
+- **Yours to shape.** 20 transitions, 6 bar styles and 6 kinds of glass can be mixed in any combination.
+- **It keeps to itself.** Your photos are never uploaded, and nothing tracks you.
 
 <p align="center">
   <img src="images/01-library.jpg" width="19%" alt="Library"> <img src="images/02-calendar.jpg" width="19%" alt="Calendar"> <img src="images/03-note.jpg" width="19%" alt="A note on the back of a photo"> <img src="images/04-video.jpg" width="19%" alt="Video player"> <img src="images/05-search.jpg" width="19%" alt="Search">
@@ -29,26 +31,114 @@ Halka Gallery is a photo and video gallery for Android 11 and later. It is about
   <img src="images/06-details.jpg" width="19%" alt="Photo details"> <img src="images/07-edit.jpg" width="19%" alt="Editor"> <img src="images/08-bars.jpg" width="19%" alt="Bar styles"> <img src="images/09-albums.jpg" width="19%" alt="Albums"> <img src="images/10-select.jpg" width="19%" alt="Selecting photos">
 </p>
 
+## Everything it does
+
+### Look around
+- **Library** with Photos, Months and Calendar views. In Calendar, each day wears one of its own photos.
+- **Videos** in a tab of their own.
+- **Albums** you can create, and move or copy photos between. Choose which ones show in Library.
+- **Memories** gathered from your own days, months and years.
+- **Map** of where your photos were taken.
+- Swipe left or right to change tabs.
+
+### Find anything
+- Search by **colour**, including any colour you mix yourself.
+- Search by date, month, album or file name.
+- Search by **English words inside a photo**, such as a bill, a sign or a screenshot. They are read on the phone while it charges.
+- Search the notes you wrote on the back of photos.
+
+### View
+- 20 transitions between photos.
+- Zoom, and rotate with two fingers to any angle.
+- Swipe up for lens, shutter, ISO, size, folder, colours and the words in the photo.
+- Set a photo as the wallpaper for the home screen, the lock screen or both.
+- Halka can be your default app for opening photos and videos.
+
+### Write on the back
+- Turn a photo over and leave a note in a handwritten style, in English or Bengali.
+- The note stays with the photo when you move it to another album or into Private.
+
+### Watch
+- Speed from 0.25× to 3×, subtitles, and a choice of audio track.
+- Fit, fill, stretch, 16:9, 4:3, 21:9 and 1:1.
+- Repeat all or part of a video, sleep timer, screen lock, louder sound, save a frame, and a pop-up window.
+- Videos carry on from where you stopped.
+
+### Edit
+- Six looks: Original, Vivid, Dusk, Frost, Noir and Fade.
+- Light, contrast, colour and warmth.
+- Crop, rotate and straighten.
+- Every edit is saved as a copy, so the original is never touched.
+
+### Keep private
+- **Private** moves photos out of the shared gallery and into the app, behind your fingerprint or screen lock.
+- **Hidden albums** keeps a whole album out of Library, Search, Memories and the map.
+- **Bin** lets you bring deleted photos back.
+
+## 20 transitions
+
+Pick one in **Albums → Settings → Transition**. Photos and tabs both use it. *Shuffle* deals a different one each time.
+
+<p align="center"><img src="images/transitions.jpg" width="80%" alt="All 20 transitions, each caught halfway: Glide, Slide, Fade, Zoom, Stack, Cube, Flip, Carousel, Book, Toss, Drop, Rise, Roll, Fan, Swirl, Curtain, Blinds, Iris, Mosaic and Shuffle"></p>
+
+## 6 bar styles, 6 kinds of glass
+
+Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it with **Liquid, Clear, Frosted, Smoke, Prism** or **Light** glass. That makes 36 looks.
+
 <p align="center"><img src="images/styles.jpg" alt="The six bar styles side by side"></p>
 
-*These pictures are drawn by the app's own interface code, filled with computer-made sample photos.*
+*All pictures on this page are drawn by the app's own interface code, filled with computer-made sample photos.*
+
+## How safe is it
+
+| Question | Answer |
+|---|---|
+| Are my photos uploaded? | **No.** The app has no server and no upload of any kind. Photos leave your phone only when you share them. |
+| Is there tracking or advertising? | **No.** There are no analytics, no ad code and no account. |
+| Why does it ask for internet? | For two things only: map pictures from OpenStreetMap, and a once-a-day check for a new version on GitHub. You can turn the check off. |
+| Who reads the words in my photos? | Only your phone. That text, and the places photos were taken, are left out of Android's cloud backup. |
+| Can other apps see my Private photos? | No. They sit in the app's own storage, which other apps cannot open. Screenshots are blocked while Private is open. |
+| Can it delete photos on its own? | No. Photos are deleted only when you ask. |
+| Can someone else fake an update? | Android installs an update over Halka only if it carries the same signature as the version you have. |
+
+**Check your download.** Each release lists the SHA-256 of its file. If yours matches, it is exactly the file that was published here.
+
+**Two limits worth knowing.** Private photos are locked but not separately encrypted, and they are not backed up. Hiding an *album* hides it in Halka only, so other gallery apps still show it. Use Private for anything sensitive.
+
+Full details are in [PRIVACY.md](PRIVACY.md).
 
 ## Install
 
 1. Open [the latest release](https://github.com/Jeet-222/halka-gallery/releases/latest) on your phone and download the `.apk` file.
-2. Open the file. If Android asks, allow your browser to install apps.
+2. Open the file. If Android asks, allow your browser to install apps. Android shows this for any app from outside the Play Store.
 3. Open Halka Gallery and allow access to photos and videos.
 
 **To update**, install the new version over the old one. Your settings, notes and Private photos stay.
 
-> **Before you uninstall:** photos moved into Private live only inside the app. Uninstalling can delete them for good, so bring them back to the gallery first. There is no backup for Private yet.
+> [!WARNING]
+> **Before you uninstall**, bring your Private photos back to the gallery. They live only inside the app, and uninstalling can delete them for good.
 
-## Good to know
+## Works on
 
-- So far it has been used day to day on one phone, a POCO F5. If something looks wrong on yours, please [open an issue](https://github.com/Jeet-222/halka-gallery/issues) with the phone model and Android version.
-- Hiding an album hides it in Halka only. The files stay where they are, so other gallery apps still show them. Use Private for anything that must not be seen elsewhere.
-- Words in photos are read on the phone, a few at a time while it charges, so search by words gets better over the first days.
+Needs **Android 11 or later**. The full liquid glass needs Android 13; older versions get a simpler glass. Tried and working on:
+
+| Brand | Tested |
+|---|---|
+| POCO | F5 |
+| Motorola | 2 phones |
+| OnePlus | 1 phone |
+| Realme | 1 phone |
+
+Running it on something else? [Tell me how it goes](https://github.com/Jeet-222/halka-gallery/issues), with your phone model and Android version.
+
+## Made by
+
+**Jeet Ghosh**, Kolkata
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeet_Ghosh-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/jeet-ghosh-da) [![GitHub](https://img.shields.io/badge/GitHub-Jeet--222-24292f?style=for-the-badge)](https://github.com/Jeet-222)
+
+If Halka makes your photos nicer to look at, a ⭐ helps others find it.
 
 ## Credits
 
-Geist, Caveat and Atma fonts (SIL Open Font License). Text recognition by [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache License 2.0). Map © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Made by [Jeet Ghosh](https://github.com/Jeet-222).
+Geist, Caveat and Atma fonts (SIL Open Font License). Text recognition by [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache License 2.0). Map © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
