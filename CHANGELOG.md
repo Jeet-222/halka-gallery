@@ -1,5 +1,10 @@
 # What changed
 
+## 2.9
+- Check for updates in Settings: see what is new, then download and install it inside the app
+- Open GitHub from the same place, to download it there instead
+- About this app: version, maker, contributors and credits, and links to the project, privacy notes and problem reports
+
 ## 2.8
 - Private backup: an encrypted copy of your Private photos that can survive an uninstall, opened only with your password
 - Restore brings back photos with their names, dates, albums and notes
