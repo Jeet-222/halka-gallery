@@ -1,0 +1,28 @@
+# Privacy
+
+Halka Gallery has no account, no ads and no tracking. It never uploads your photos or videos.
+
+**When it uses the internet**
+
+- **Map.** Opening the map downloads map pictures from OpenStreetMap. Their server sees your internet address and which area of the map is on screen, as with any website.
+- **Updates.** At most once a day, the app asks GitHub for the number of the newest version. It sends nothing about you or your photos. Turn it off in Albums → Settings → Tell me about updates.
+
+**What stays on the phone**
+
+- Words read from photos, and the places photos were taken. Both are left out of Android's backup.
+- Photos in Private. They are stored inside the app's own space, which other apps cannot open. They are not encrypted separately and are not backed up.
+
+**What Android may back up**
+
+If your phone's own backup is on, Android can save the app's settings and the notes you write on photos to your Google account.
+
+**Permissions**
+
+| Permission | Why |
+|---|---|
+| Photos and videos | To show them |
+| Location inside photos | To place them on the map and in details |
+| Manage media | Optional: fewer pop-ups when you delete or move |
+| Fingerprint or screen lock | To open Private and hidden albums |
+| Wallpaper | To set a photo as wallpaper |
+| Internet | Map and update check only |
