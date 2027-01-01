@@ -26,5 +26,5 @@
 
 ## 1.0 to 2.0
 - Library, Videos, Albums, Memories, Months, Calendar and Map
-- Viewer with 19 transitions, editor, full video player
+- Viewer with 20 transitions, editor, full video player
 - Private, Bin, colour search and words in photos
