@@ -40,7 +40,7 @@
 - **Sort** Library, Videos and albums by date, name, size or length. Sort albums by latest photo, and the album you just added to comes first.
 - **Memories** gathered from your own days, months and years.
 - **Map** of where your photos were taken.
-- Swipe left or right to change tabs.
+- Swipe left or right to change tabs. Settings is one tap away at the top of every tab.
 
 ### Find anything
 - Search by **colour**, including any colour you mix yourself.
@@ -66,15 +66,18 @@
 - Videos carry on from where you stopped.
 
 ### Edit
-- Six looks: Original, Vivid, Dusk, Frost, Noir and Fade.
-- Light, contrast, colour and warmth.
+- Twelve looks: Original, Vivid, Dusk, Frost, Noir, Fade, Golden, Film, Mint, Rose, Sepia and Night.
+- Light, contrast, colour, warmth, tint, matte and dark or light edges. One tap on the wand sets light and colour for you, and a finger on the photo shows it as it was.
+- **Draw** with a pen or marker in eight colours, and **Hide** faces, numbers or addresses under a blur before you share.
 - Crop, rotate and straighten.
 - **Fit for social media:** put the whole photo in a frame of the right size for WhatsApp, Instagram, Facebook, LinkedIn, X, YouTube, Telegram or Pinterest. Nothing is cut. The space around it can be white, a blur of the photo, or any colour you choose.
+- **Collage:** select two to nine photos, pick a layout and shape, then drag, zoom and swap them. Set the gap, the corners and the colour behind.
 - Every edit is saved as a copy, so the original is never touched.
 
 ### Keep private
-- **Private** moves photos out of the shared gallery and into the app, behind your fingerprint or screen lock. Move a whole folder at once and it stays a folder inside.
-- **Private backup** (new in 2.8) keeps an encrypted copy of every Private photo and video in `Documents/Halka Private`, so they can survive an uninstall. Only your password opens it.
+- **Private** moves photos out of the shared gallery and into the app, behind a lock. Move a whole folder at once and it stays a folder inside.
+- **Your own lock:** open Private with a PIN, a pattern or a password, typed right on its page, or with your fingerprint or the phone's lock. The keys are cut from the same glass as your buttons.
+- **Private backup** keeps an encrypted copy of every Private photo and video in `Documents/Halka Private`, so they can survive an uninstall. Only your password opens it.
 - **Hidden albums** keeps a whole album out of Library, Search, Memories and the map.
 - **Bin** lets you bring deleted photos back.
 
@@ -89,11 +92,11 @@
 - Choose which tabs the bottom bar shows, and whether videos appear in Library and Albums.
 - Choose how far one swipe scrolls.
 
-<p align="center"><img src="images/new-3.jpg" alt="New in 3.0: whole photos for WhatsApp, folders inside Private, albums four across, and sorting"></p>
+<p align="center"><img src="images/new-31.jpg" alt="New in 3.1: a PIN or pattern for Private in the glass you chose, collages, and drawing on photos"></p>
 
 ## 20 transitions
 
-Pick one in **Albums → Settings → Look and feel → Transition**. Photos and tabs both use it. *Shuffle* deals a different one each time.
+Pick one in **Settings → Look and feel → Transition**. Photos and tabs both use it. *Shuffle* deals a different one each time.
 
 <p align="center"><img src="images/transitions.jpg" width="80%" alt="All 20 transitions, each caught halfway: Glide, Slide, Fade, Zoom, Stack, Cube, Flip, Carousel, Book, Toss, Drop, Rise, Roll, Fan, Swirl, Curtain, Blinds, Iris, Mosaic and Shuffle"></p>
 
@@ -114,6 +117,8 @@ Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it 
 | Why does it ask for internet? | For two things only: map pictures from OpenStreetMap, and new versions from GitHub. It checks at most once a day, which you can turn off, or when you open Updates. It downloads a new version only when you tap **Update now**. |
 | Who reads the words in my photos? | Only your phone. That text, and the places photos were taken, are left out of Android's cloud backup. |
 | Can other apps see my Private photos? | No. They sit in the app's own storage, which other apps cannot open. Screenshots are blocked while Private is open. |
+| What if I forget my PIN? | Your fingerprint or the phone's own lock still opens Private, unless you turned that off. If you did, only your PIN opens it and nobody can reset it, so turn on Private backup first. |
+| Can someone keep guessing my PIN? | After five wrong tries Halka makes them wait, from 30 seconds up to 5 minutes each time. |
 | Can someone open my Private backup? | Not without your password. Every file is locked with AES-256 encryption, and even the photo's name is hidden. Halka never uploads the backup. |
 | Can it delete photos on its own? | No. Photos are deleted only when you ask. |
 | Can someone else fake an update? | Android installs an update over Halka only if it carries the same signature as the version you have. From 2.9, Halka also compares the downloaded file with the fingerprint GitHub lists for it before handing it to Android. |
@@ -131,16 +136,16 @@ Full details are in [PRIVACY.md](PRIVACY.md).
 2. Open the file. If Android asks, allow your browser to install apps. Android shows this for any app from outside the Play Store.
 3. Open Halka Gallery and allow access to photos and videos.
 
-**To update**, from version 2.9 open **Albums → Settings → Check for updates** and tap **Update now**. The app downloads the new version and Android asks before installing it. The first time, Android also asks you to allow installs from Halka Gallery.
+**To update**, from version 2.9 open **Settings → Check for updates** and tap **Update now**. Before 3.1, Settings is in the Albums tab. The app downloads the new version and Android asks before installing it. The first time, Android also asks you to allow installs from Halka Gallery.
 
 You can always download the new `.apk` from this page and install it over the old one instead. Either way, your settings, notes and Private photos stay.
 
 > [!WARNING]
-> **Keep your Private photos safe.** From version 2.8, turn on **Albums → Settings → Private backup** and choose a password. Before you uninstall, open Private backup and check that it says everything is backed up.
+> **Keep your Private photos safe.** Turn on **Settings → Private backup** and choose a password. Before you uninstall, open Private backup and check that it says everything is backed up.
 >
 > Without a backup, Private photos live only inside the app, and uninstalling can delete them for good.
 
-**To bring them back** after reinstalling, open **Albums → Settings → Private backup → Restore from a backup**, choose the folder `Documents/Halka Private`, and type your password.
+**To bring them back** after reinstalling, open **Settings → Private backup → Restore from a backup**, choose the folder `Documents/Halka Private`, and type your password.
 
 - **Don't lose the password.** It is never sent anywhere, so nobody can recover it, including the developer.
 - **The backup is on the same phone.** To be safe if the phone is lost or reset, copy the `Halka Private` folder to a computer or another drive.

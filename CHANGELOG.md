@@ -1,5 +1,17 @@
 # What changed
 
+## 3.1
+- Lock Private with your own PIN, pattern or password, typed right on its page, in the glass you chose for buttons
+- Your fingerprint or the phone's lock can open it too, or you can turn that off
+- Hidden albums and Private backup open with the same lock
+- Photos open and close without a jump at every grid size, and the bars fade instead of vanishing
+- The page behind an opening photo is painted once, not on every frame
+- A quick swipe right after opening a photo is no longer lost
+- Settings at the top of every tab
+- Collages: two to nine photos, 50 layouts, six shapes, with gap, corners and colour
+- Editor: six more looks, tint, matte and edges, a one-tap fix, and press the photo to compare
+- Draw on a photo with a pen or marker, or rub over something to hide it
+
 ## 3.0
 - Move a whole folder to Private, and it stays a folder inside
 - Fit a whole photo into the right size for WhatsApp, Instagram, Facebook, LinkedIn, X and more, with any colour around it

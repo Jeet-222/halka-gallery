@@ -5,12 +5,13 @@ Halka Gallery has no account, no ads and no tracking. It never uploads your phot
 **When it uses the internet**
 
 - **Map.** Opening the map downloads map pictures from OpenStreetMap. Their server sees your internet address and which area of the map is on screen, as with any website.
-- **Updates.** At most once a day, and whenever you open Updates, the app asks GitHub about the newest version. If you tap Update now, it downloads that version from GitHub. It sends nothing about you or your photos, though GitHub sees your internet address, as with any website. To turn off the daily check, go to Albums → Settings → Check for updates → Tell me about updates.
+- **Updates.** At most once a day, and whenever you open Updates, the app asks GitHub about the newest version. If you tap Update now, it downloads that version from GitHub. It sends nothing about you or your photos, though GitHub sees your internet address, as with any website. To turn off the daily check, go to Settings → Check for updates → Tell me about updates.
 
 **What stays on the phone**
 
 - Words read from photos, and the places photos were taken. Both are left out of Android's backup.
 - Photos in Private. They are stored inside the app's own space, which other apps cannot open. They are not encrypted separately there.
+- Your PIN, pattern or password for Private, from version 3.1. Halka keeps only a salted, one-way fingerprint of it (PBKDF2), never the code itself, and leaves it out of Android's backup. It is a lock on the app, not encryption.
 
 **Private backup (off until you turn it on)**
 
