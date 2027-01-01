@@ -5,7 +5,7 @@ Halka Gallery has no account, no ads and no tracking. It never uploads your phot
 **When it uses the internet**
 
 - **Map.** Opening the map downloads map pictures from OpenStreetMap. Their server sees your internet address and which area of the map is on screen, as with any website.
-- **Updates.** At most once a day, the app asks GitHub for the number of the newest version. It sends nothing about you or your photos. Turn it off in Albums → Settings → Tell me about updates.
+- **Updates.** At most once a day, and whenever you open Updates, the app asks GitHub about the newest version. If you tap Update now, it downloads that version from GitHub. It sends nothing about you or your photos, though GitHub sees your internet address, as with any website. To turn off the daily check, go to Albums → Settings → Check for updates → Tell me about updates.
 
 **What stays on the phone**
 
@@ -31,4 +31,5 @@ If your phone's own backup is on, Android can save the app's settings and the no
 | Manage media | Optional: fewer pop-ups when you delete or move |
 | Fingerprint or screen lock | To open Private and hidden albums |
 | Wallpaper | To set a photo as wallpaper |
-| Internet | Map and update check only |
+| Internet | Map, update check and update download only |
+| Install unknown apps | Optional: to install Halka's own updates from inside the app |
