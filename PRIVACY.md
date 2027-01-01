@@ -10,7 +10,13 @@ Halka Gallery has no account, no ads and no tracking. It never uploads your phot
 **What stays on the phone**
 
 - Words read from photos, and the places photos were taken. Both are left out of Android's backup.
-- Photos in Private. They are stored inside the app's own space, which other apps cannot open. They are not encrypted separately and are not backed up.
+- Photos in Private. They are stored inside the app's own space, which other apps cannot open. They are not encrypted separately there.
+
+**Private backup (off until you turn it on)**
+
+From version 2.8, the app can keep a copy of your Private photos and videos in `Documents/Halka Private` on your phone. Each file is encrypted with AES-256 under a key that only your password unlocks. File names, dates, albums and notes are encrypted too. Others could still see how many files there are and roughly how big they are.
+
+The app never uploads this folder and never sends your password. If you forget the password, the backup cannot be opened by anyone. If you use another app that syncs your Documents folder, that app may copy the encrypted files.
 
 **What Android may back up**
 
