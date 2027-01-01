@@ -1,5 +1,13 @@
 # What changed
 
+## 3.2
+- Smoother everywhere: scrolling, pinching, changing tabs, opening Private and its lock, and every menu
+- The glass needs about a third of the drawing work it did, and almost none while nothing moves
+- Photos load quietly in the background, so they no longer get in the way of a swipe or pinch
+- Videos opens with your folders first. Spread two fingers, or tap All videos, to see every video
+- Light mode, dark mode, or the same as your phone: Settings → Theme
+- A faint dark line at the edge of blurred glass is gone
+
 ## 3.1
 - Lock Private with your own PIN, pattern or password, typed right on its page, in the glass you chose for buttons
 - Your fingerprint or the phone's lock can open it too, or you can turn that off

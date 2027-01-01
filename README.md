@@ -18,7 +18,7 @@
 ## Why Halka
 
 - **Real glass, not a grey blur.** Bars and buttons bend and blur the photo behind them as you scroll. Tilt the phone and the light on the glass moves with your hand.
-- **Built for fast screens.** Every screen was measured frame by frame, and work that did not need repeating was taken out. It is made for 120 Hz phones.
+- **Built for fast screens.** Every screen was measured frame by frame, and a page that has not changed is not drawn again. It is made for 120 Hz phones.
 - **Full size, tiny app.** An editor, a video player with subtitles, a map, a private space and text search, all in about 5 MB.
 - **Photos that remember.** Turn any photo over, like a paper print, and write on the back. Search finds those words years later.
 - **Yours to shape.** 20 transitions, 6 bar styles and 6 kinds of glass can be mixed in any combination.
@@ -35,7 +35,7 @@
 
 ### Look around
 - **Library** with Photos, Months and Calendar views. In Calendar, each day wears one of its own photos.
-- **Videos** in a tab of their own.
+- **Videos** in a tab of their own, folder by folder. Spread two fingers to see them all together.
 - **Albums** you can create, and move or copy photos between. Choose which ones show in Library, and pinch to fit one to four across.
 - **Sort** Library, Videos and albums by date, name, size or length. Sort albums by latest photo, and the album you just added to comes first.
 - **Memories** gathered from your own days, months and years.
@@ -89,10 +89,11 @@
 <p align="center"><img src="images/widgets.jpg" width="90%" alt="Photo, Latest photos and Shortcuts widgets on a home screen"></p>
 
 ### Make it yours
+- **Dark, light, or the same as your phone.** Photos, the editor and videos always open on a dark background.
 - Choose which tabs the bottom bar shows, and whether videos appear in Library and Albums.
 - Choose how far one swipe scrolls.
 
-<p align="center"><img src="images/new-31.jpg" alt="New in 3.1: a PIN or pattern for Private in the glass you chose, collages, and drawing on photos"></p>
+<p align="center"><img src="images/new-32.jpg" alt="New in 3.2: light mode, a theme that can follow the phone, and videos sorted into folders"></p>
 
 ## 20 transitions
 
