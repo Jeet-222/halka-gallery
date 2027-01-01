@@ -1,5 +1,10 @@
 # What changed
 
+## 2.9.1
+- Settings, menus and pop-ups now wear the glass you choose in Button glass
+- The message in an empty Private folder no longer runs off the screen
+- Long words fit better on narrow phones and at large display sizes
+
 ## 2.9
 - Check for updates in Settings: see what is new, then download and install it inside the app
 - Open GitHub from the same place, to download it there instead
