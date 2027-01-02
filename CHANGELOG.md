@@ -1,5 +1,11 @@
 # What changed
 
+## 4.0.1
+- Songs, playlists and the queue in Music scroll smoothly: each row is painted once and then only moved
+- Changing songs, by swipe or by button, no longer stutters, and the next song starts at once
+- Covers load quietly and wait while a list flies past
+- The open player needs far less drawing work
+
 ## 4.0
 - **Music:** a new tab that plays the songs on your phone, also while the app is closed
 - Songs, albums, artists, folders and playlists, with search, hearts, and lists of what you added or play most
