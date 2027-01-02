@@ -1,5 +1,13 @@
 # What changed
 
+## 4.2
+- **Faster scrolling:** a short flick now carries the page far at once and stops soon, instead of drifting on slowly. This works on every page
+- The photos where a flick will land are loaded first
+- The Scroll distance setting is gone, since it is no longer needed
+- **Deleting is instant:** photos, videos and songs leave the screen as you delete them, also in Private and in the Bin. If Android refuses, they come back
+- Songs ask before they are deleted, because they do not go to the Bin
+- The small music player closes up smoothly when you pull it down, and opens the same way
+
 ## 4.1
 - **Six new kinds of glass:** Ribbed, Ice, Rain, Soap, Chrome and Neon, so there are twelve to choose from
 - They work on every button, bar and menu, in the music player, on the Private lock and on photo widgets, in dark and light mode

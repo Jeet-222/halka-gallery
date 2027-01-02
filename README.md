@@ -21,6 +21,7 @@
 - **Built for fast screens.** Every screen was measured frame by frame, and a page that has not changed is not drawn again. It is made for 120 Hz phones.
 - **Full size, tiny app.** An editor, a video player with subtitles, a music player with an equaliser, a map, a private space and text search, all in about 5 MB.
 - **Photos that remember.** Turn any photo over, like a paper print, and write on the back. Search finds those words years later.
+- **Quick under your finger.** A short flick carries you through many screens of photos and stops right after, without drifting.
 - **Yours to shape.** 20 transitions, 6 bar styles and 12 kinds of glass can be mixed in any combination.
 - **It keeps to itself.** Your photos and music are never uploaded, and nothing tracks you.
 
@@ -89,7 +90,7 @@
 - **Your own lock:** open Private with a PIN, a pattern or a password, typed right on its page, or with your fingerprint or the phone's lock. The keys are cut from the same glass as your buttons.
 - **Private backup** keeps an encrypted copy of every Private photo and video in `Documents/Halka Private`, so they can survive an uninstall. Only your password opens it.
 - **Hidden albums** keeps a whole album out of Library, Search, Memories and the map.
-- **Bin** lets you bring deleted photos back.
+- **Bin** lets you bring deleted photos back. What you delete leaves the screen at once.
 
 ### On your home screen
 - **Photos in glass**, in three sizes: a glass frame, or a glass book whose pages turn. They change by themselves, from every 5 seconds to every 5 minutes, and carry no text.
@@ -102,7 +103,6 @@
 ### Make it yours
 - **Dark, light, or the same as your phone.** Videos and the editor always stay dark.
 - Choose which tabs the bottom bar shows, and whether videos appear in Library and Albums.
-- Choose how far one swipe scrolls.
 - Halka opens where you left off, or always at Library if you prefer.
 
 <p align="center"><img src="images/new-32.jpg" alt="New in 3.2: light mode, a theme that can follow the phone, and videos sorted into folders"></p>
