@@ -1,5 +1,11 @@
 # What changed
 
+## 3.3
+- In light mode, the space around a full-screen photo is white
+- Back in Settings returns to the page before, instead of closing everything
+- Halka opens where you left off: same page, view, album and scroll place. Turn it off in Settings → Look and feel
+- Private and hidden albums are never reopened this way
+
 ## 3.2
 - Smoother everywhere: scrolling, pinching, changing tabs, opening Private and its lock, and every menu
 - The glass needs about a third of the drawing work it did, and almost none while nothing moves

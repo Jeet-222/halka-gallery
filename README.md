@@ -89,9 +89,10 @@
 <p align="center"><img src="images/widgets.jpg" width="90%" alt="Photo, Latest photos and Shortcuts widgets on a home screen"></p>
 
 ### Make it yours
-- **Dark, light, or the same as your phone.** Photos, the editor and videos always open on a dark background.
+- **Dark, light, or the same as your phone.** Videos and the editor always stay dark.
 - Choose which tabs the bottom bar shows, and whether videos appear in Library and Albums.
 - Choose how far one swipe scrolls.
+- Halka opens where you left off, or always at Library if you prefer.
 
 <p align="center"><img src="images/new-32.jpg" alt="New in 3.2: light mode, a theme that can follow the phone, and videos sorted into folders"></p>
 
