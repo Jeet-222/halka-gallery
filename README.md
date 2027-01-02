@@ -21,7 +21,7 @@
 - **Built for fast screens.** Every screen was measured frame by frame, and a page that has not changed is not drawn again. It is made for 120 Hz phones.
 - **Full size, tiny app.** An editor, a video player with subtitles, a music player with an equaliser, a map, a private space and text search, all in about 5 MB.
 - **Photos that remember.** Turn any photo over, like a paper print, and write on the back. Search finds those words years later.
-- **Yours to shape.** 20 transitions, 6 bar styles and 6 kinds of glass can be mixed in any combination.
+- **Yours to shape.** 20 transitions, 6 bar styles and 12 kinds of glass can be mixed in any combination.
 - **It keeps to itself.** Your photos and music are never uploaded, and nothing tracks you.
 
 <p align="center">
@@ -93,7 +93,7 @@
 
 ### On your home screen
 - **Photos in glass**, in three sizes: a glass frame, or a glass book whose pages turn. They change by themselves, from every 5 seconds to every 5 minutes, and carry no text.
-- Show 1 to 20 photos: a mix, this day in other years, favourites, newest, one album, or the ones you pick. Choose any of the six kinds of glass.
+- Show 1 to 20 photos: a mix, this day in other years, favourites, newest, one album, or the ones you pick. Choose any of the twelve kinds of glass.
 - **Music**, **Latest photos** and **Shortcuts** widgets in the same glass. All of them can be resized, and changed later in Settings.
 - Widgets never show anything from Private or hidden albums.
 
@@ -113,11 +113,17 @@ Pick one in **Settings → Look and feel → Transition**. Photos and tabs both 
 
 <p align="center"><img src="images/transitions.jpg" width="80%" alt="All 20 transitions, each caught halfway: Glide, Slide, Fade, Zoom, Stack, Cube, Flip, Carousel, Book, Toss, Drop, Rise, Roll, Fan, Swirl, Curtain, Blinds, Iris, Mosaic and Shuffle"></p>
 
-## 6 bar styles, 6 kinds of glass
+## 6 bar styles, 12 kinds of glass
 
-Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it with **Liquid, Clear, Frosted, Smoke, Prism** or **Light** glass. That makes 36 looks.
+Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it with any glass. That makes 72 looks.
 
 <p align="center"><img src="images/styles.jpg" alt="The six bar styles side by side"></p>
+
+The glass is **Liquid, Clear, Frosted, Smoke, Prism, Light, Ribbed, Ice, Rain, Soap, Chrome** or **Neon**. It changes the buttons, bars, menus, the music player and the lock on Private, in dark and in light mode. Pick one in **Settings → Look and feel → Button glass**.
+
+<p align="center"><img src="images/glasses.jpg" alt="The twelve kinds of glass over four photos: Liquid, Clear, Frosted, Smoke, Prism, Light, Ribbed, Ice, Rain, Soap, Chrome and Neon"></p>
+
+<p align="center"><img src="images/new-41.jpg" alt="New in 4.1: the glass picker, Neon and Soap in the library, and Ice in the music player"></p>
 
 *All pictures on this page are drawn by the app's own interface code, filled with computer-made sample photos.*
 

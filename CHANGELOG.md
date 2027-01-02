@@ -1,5 +1,10 @@
 # What changed
 
+## 4.1
+- **Six new kinds of glass:** Ribbed, Ice, Rain, Soap, Chrome and Neon, so there are twelve to choose from
+- They work on every button, bar and menu, in the music player, on the Private lock and on photo widgets, in dark and light mode
+- Pick one in Settings → Look and feel → Button glass
+
 ## 4.0.1
 - Songs, playlists and the queue in Music scroll smoothly: each row is painted once and then only moved
 - Changing songs, by swipe or by button, no longer stutters, and the next song starts at once
