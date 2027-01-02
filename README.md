@@ -11,7 +11,7 @@
   <a href="#why-halka">Why Halka</a> · <a href="#everything-it-does">Features</a> · <a href="#20-transitions">Transitions</a> · <a href="#how-safe-is-it">Safety</a> · <a href="#install">Install</a> · <a href="CHANGELOG.md">What changed</a>
 </p>
 
-**Halka Gallery** is a photo and video gallery that looks like glass, moves like water, and keeps your photos to yourself. The whole app is about 5 MB. It is free, with no ads and no account.
+**Halka Gallery** is a photo and video gallery, and a music player, that looks like glass, moves like water, and keeps your photos to yourself. The whole app is about 5 MB. It is free, with no ads and no account.
 
 *Halka* (হালকা) is Bengali for *light*.
 
@@ -19,10 +19,10 @@
 
 - **Real glass, not a grey blur.** Bars and buttons bend and blur the photo behind them as you scroll. Tilt the phone and the light on the glass moves with your hand.
 - **Built for fast screens.** Every screen was measured frame by frame, and a page that has not changed is not drawn again. It is made for 120 Hz phones.
-- **Full size, tiny app.** An editor, a video player with subtitles, a map, a private space and text search, all in about 5 MB.
+- **Full size, tiny app.** An editor, a video player with subtitles, a music player with an equaliser, a map, a private space and text search, all in about 5 MB.
 - **Photos that remember.** Turn any photo over, like a paper print, and write on the back. Search finds those words years later.
 - **Yours to shape.** 20 transitions, 6 bar styles and 6 kinds of glass can be mixed in any combination.
-- **It keeps to itself.** Your photos are never uploaded, and nothing tracks you.
+- **It keeps to itself.** Your photos and music are never uploaded, and nothing tracks you.
 
 <p align="center">
   <img src="images/01-library.jpg" width="19%" alt="Library"> <img src="images/02-calendar.jpg" width="19%" alt="Calendar"> <img src="images/03-note.jpg" width="19%" alt="A note on the back of a photo"> <img src="images/04-video.jpg" width="19%" alt="Video player"> <img src="images/05-search.jpg" width="19%" alt="Search">
@@ -65,6 +65,16 @@
 - Repeat all or part of a video, sleep timer, screen lock, louder sound, save a frame, and a pop-up window.
 - Videos carry on from where you stopped.
 
+### Listen
+- **Music** plays the songs on your phone, by song, album, artist, folder or playlist, and keeps playing when you close the app.
+- The player shows the cover, or turns it into a record. Spin the record with a finger to move through the song.
+- **Equaliser** with 12 presets, five bands, bass, surround and loudness. The effects are your phone's own, so a few phones may leave some out.
+- Queue, shuffle, repeat, speed, sleep timer, and no gap between songs.
+- Controls on the lock screen, in the notification and from your headphones.
+- Don't need it? Turn the tab off in **Settings → Look and feel → Bottom bar tabs**.
+
+<p align="center"><img src="images/new-40.jpg" alt="New in 4.0: the music player, the equaliser, the song list and the record"></p>
+
 ### Edit
 - Twelve looks: Original, Vivid, Dusk, Frost, Noir, Fade, Golden, Film, Mint, Rose, Sepia and Night.
 - Light, contrast, colour, warmth, tint, matte and dark or light edges. One tap on the wand sets light and colour for you, and a finger on the photo shows it as it was.
@@ -82,11 +92,12 @@
 - **Bin** lets you bring deleted photos back.
 
 ### On your home screen
-- **Photo** widgets in three sizes: memories, favourites, newest photos or one album. They change through the day, or when you tap the button.
-- **Latest photos** and **Shortcuts** widgets. All of them can be resized.
+- **Photos in glass**, in three sizes: a glass frame, or a glass book whose pages turn. They change by themselves, from every 5 seconds to every 5 minutes, and carry no text.
+- Show 1 to 20 photos: a mix, this day in other years, favourites, newest, one album, or the ones you pick. Choose any of the six kinds of glass.
+- **Music**, **Latest photos** and **Shortcuts** widgets in the same glass. All of them can be resized, and changed later in Settings.
 - Widgets never show anything from Private or hidden albums.
 
-<p align="center"><img src="images/widgets.jpg" width="90%" alt="Photo, Latest photos and Shortcuts widgets on a home screen"></p>
+<p align="center"><img src="images/widgets.jpg" width="90%" alt="Glass frame, glass book, Latest photos, Shortcuts and Music widgets on a home screen"></p>
 
 ### Make it yours
 - **Dark, light, or the same as your phone.** Videos and the editor always stay dark.
@@ -114,7 +125,7 @@ Choose **Classic, One bar, Islands, Dock, Square** or **Minimal**, then pair it 
 
 | Question | Answer |
 |---|---|
-| Are my photos uploaded? | **No.** The app has no server and no upload of any kind. Photos leave your phone only when you share them. |
+| Are my photos or songs uploaded? | **No.** The app has no server and no upload of any kind. They leave your phone only when you share them. |
 | Is there tracking or advertising? | **No.** There are no analytics, no ad code and no account. |
 | Why does it ask for internet? | For two things only: map pictures from OpenStreetMap, and new versions from GitHub. It checks at most once a day, which you can turn off, or when you open Updates. It downloads a new version only when you tap **Update now**. |
 | Who reads the words in my photos? | Only your phone. That text, and the places photos were taken, are left out of Android's cloud backup. |
@@ -136,7 +147,7 @@ Full details are in [PRIVACY.md](PRIVACY.md).
 
 1. Open [the latest release](https://github.com/Jeet-222/halka-gallery/releases/latest) on your phone and download the `.apk` file.
 2. Open the file. If Android asks, allow your browser to install apps. Android shows this for any app from outside the Play Store.
-3. Open Halka Gallery and allow access to photos and videos.
+3. Open Halka Gallery and allow access to photos and videos. It asks about music only when you open the Music tab.
 
 **To update**, from version 2.9 open **Settings → Check for updates** and tap **Update now**. Before 3.1, Settings is in the Albums tab. The app downloads the new version and Android asks before installing it. The first time, Android also asks you to allow installs from Halka Gallery.
 

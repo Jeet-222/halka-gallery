@@ -1,5 +1,19 @@
 # What changed
 
+## 4.0
+- **Music:** a new tab that plays the songs on your phone, also while the app is closed
+- Songs, albums, artists, folders and playlists, with search, hearts, and lists of what you added or play most
+- A glass player with the cover, or a turning record you can spin with a finger to move through the song
+- Equaliser with 12 presets and five bands, plus bass, surround and loudness
+- Queue you can reorder, shuffle, repeat, speed, sleep timer, and no gap between songs
+- A small player above the bar: tap it to open, swipe it for the next song, swipe down to put it away
+- Turn the Music tab off in Settings → Look and feel → Bottom bar tabs
+- **New widgets:** your photos in a real glass frame, or as pages of a glass book, with no text on them
+- Photo widgets change by themselves. Choose 1 to 20 photos, how often they change, and the kind of glass, or pick the photos yourself
+- A Music widget, and Latest photos and Shortcuts in the same glass
+- Change a widget later in Settings → Home screen widgets
+- In light mode, photo details rise cleanly, without dark flashes
+
 ## 3.3
 - In light mode, the space around a full-screen photo is white
 - Back in Settings returns to the page before, instead of closing everything
